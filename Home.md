@@ -19,11 +19,26 @@
 # AÑO:
 
 # 2020-2020
+**INTRODUCCION**
+
+El propósito de este proyecto es recoger, analizar y definir las necesidades de alto nivel y las características del manejo de información de los Nacimientos y Defunciones producidas entre
+
+los años 1990 y 2018, obtenidas del Instituto Nacional de Estadística y Censos (INEC), los cuales brindarán información a los usuarios de acuerdo a que campo en específico que se desea conocer como por ejemplo información del paciente (nacionalidad, etnia, área de residencia, asistido por, estado civil, controles prenatales y la edad, sexó, causa de la muerte.)
+
+Este proyecto asegura la producción de software de alta calidad, el cual debe tener una interfaz amigable y comprensible, además de llegar a las necesidades del usuario final.
+
 **OBJETIVO**
+
 **OBJETIVO GENERAL**
 
-Elaborar un sistema web que se conecte a una base de datos Postgres SQL y mediante el ingreso de los tipos de usuario gestionar o consultar la base de datos de nacimientos y defunciones, la obtención de datos para el sistema será desde la base de datos que enviara a reportes mediante un programa en eclipse y Servicios del año 2014 en el estado ecuatoriano.
+Elaborar un sistema web que se conecte a una base de datos PostgreSQL y mediante el ingreso de los tipos de usuario gestionar o consultar la base de datos de nacimientos y defunciones, la obtención de datos para el sistema será desde la base de datos que enviara los reportes mediante una consulta realizada atreves de nuestro programa en eclipse se mostraran los datos del año 2018 sobre los nacimientos y defunciones en todo el Ecuador.
 
+**OBJETIVO ESPECIFICO**
+
+- Este proyecto además de cumplir con la visión impuesta, también se debe respetar un conjunto de limitaciones llamadas restricciones las cuales están interrelacionadas, es decir que si nosotros modificamos una de las restricciones las demás se verán afectadas.
+- Ofrece al usuario final excelente calidad y eficiencia del programa.
+- Integra continuamente la arquitectura para producir nuevas versiones mejoradas de acuerdo a las necesidades del usuario.
+- Está diseñado para proporcionar a los usuarios todo tipo de información (simple o barras estadísticas) de nacimientos, defunciones por tiempo o ubicación geográfica.
 
 **FASE DE ELABORACIÓN**
 
